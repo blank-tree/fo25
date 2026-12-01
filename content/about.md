@@ -32,7 +32,8 @@ This website doesn’t use trackers or cookies.
 2017 – for your eyes only – Kaskadenhalle, Toni-Areal, Zürich  
 
 **selected group exhibitions**  
-2026 – roaming & messages – Frisch, Kabinett Visarte, Zürich  
+2026 – roaming – NEU!, Winterthur  
+2026 – messages & roaming – Frisch, Kabinett Visarte, Zürich  
 2026 – i dropped the metal ball on the glass table and it broke. what is it? & messages – knowledge beyond, HSLU DFK, Lucerne  
 2026 – no Artificial Intelligence – Einsichten, Kupper Modern, Zürich  
 2026 – messages – Shifting Regimes; Changing Orders – Normative Orders, Goethe University, Frankfurt am Main DE  
@@ -69,6 +70,7 @@ This website doesn’t use trackers or cookies.
 2017 – HERE – Toni-Areal, Zürich  
 
 **selected publications, lectures, panels, and talks**  
+2026 – these burning bridges aren't as bright as I had hoped – keynote, GLAMhack 2026, Winterthur  
 2026 – zu Zombiewissen: Was für ein Wissen schlurft durch die Texte einer von KI durchsetzten Welt? – essay, Exemplar #2, HSLU DFK  
 2026 – on machines congregating – Shifting Regimes; Changing Orders – Normative Orders, Goethe University, Frankfurt am Main DE  
 2026 – KI und Diversität: Faire Zukunft oder kopieren wir die Vergangenheit? – lecture, KI Kompass, VPPL ETH  
